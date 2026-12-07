@@ -3,7 +3,7 @@
 Site institucional de uma organização do terceiro setor, desenvolvido como **SPA** (Single Page Application) em HTML5, CSS3 e JavaScript puro (ES6 Modules). Apresenta a instituição, campanhas de doação, indicadores de impacto e um formulário de cadastro de voluntários com validação em tempo real.
 
 > Projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas.
-> Autor: **<seu nome>** · Repositório: **<URL do GitHub>** · Site publicado: **<URL do deploy>**
+> Autor: **Pedro (ASOBR4)** · Repositório: **https://github.com/ASOBR4/projeto-ong** · Site publicado: **a definir**
 
 ## Tecnologias
 
@@ -55,7 +55,7 @@ projeto-ong/
 ## Instalação
 
 ```bash
-git clone <URL-do-repositorio>
+git clone https://github.com/ASOBR4/projeto-ong.git
 cd projeto-ong
 npm install
 ```
